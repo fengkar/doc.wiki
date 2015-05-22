@@ -1,2 +1,2 @@
-## mac tools
-#### [sublime package control](https://packagecontrol.io/)
+## tools
+#### [development tools](https://github.com/fengkar/doc/wiki/dev-tools)
