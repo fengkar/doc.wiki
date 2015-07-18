@@ -2,7 +2,7 @@
 vi filename :打开或新建文件，并将光标置于第一行首
 vi +n filename ：打开文件，并将光标置于第n行首
 vi + filename ：打开文件，并将光标置于最后一行首
-vi +/pattern filename：打开文件，并将光标置于第一个与pattern匹配的串处
+vi +/pattern filename：打开文件，并将光标``置于第一个与pattern匹配的串处
 vi -r filename ：在上次正用vi编辑时发生系统崩溃，恢复filename
 vi filename….filename ：打开多个文件，依次进行编辑
 
@@ -102,3 +102,7 @@ mesg：允许vi显示其他用户用write写到自己终端上的信息
 “?p：取出寄存器？中的内容并将其放到光标位置处。这里？可以是一个字母，也可以是一个数字
 ndd：将当前行及其下共n行文本删除，并将所删内容放到1号删除寄存器中。
 
+
+`1. * > 
+***
+`
