@@ -40,7 +40,7 @@ ps -p PID -o lstart
 find .  -type f -size -10k -print | xargs grep "taobao.ali"
 
 --- mysql
-mysql -h mysql.rds.aliyuncs.com -P 3306  -u x -prdssync;
+mysql -h mysql.rds.aliyuncs.com -P 3306  -u x -pssync;
 show databases;
 use sys_info;
 show tables;
@@ -48,7 +48,7 @@ truncate table tabelName;
 exit;
 
 --- zookeeper
-zkCli.sh –server 10.77.20.23:2181
+zkCli.sh –server 127.0.0.1:2181
 ./zkServer.sh status -server 127.0.0.1:8080
 
 ``` sh
