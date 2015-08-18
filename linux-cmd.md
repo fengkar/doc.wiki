@@ -13,7 +13,7 @@ netstat -lnp|awk 'BEGIN{prt=":80"}{if ($4 ~ prt) print $0}'
 echo -e \n |telnet baidu.com 80|fgrep Connected
 
 -- nc
-
+nc -z  -w 10  %IP%    %PORT%
 
 --- awk
 fgrep full /home/admin/logs/hsf/hsf-remoting.log |awk '{a[$3]++} END{for(i in a) print i,a[i]}'
