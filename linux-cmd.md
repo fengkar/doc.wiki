@@ -51,4 +51,4 @@ exit;
 zkCli.sh –server 127.0.0.1:2181
 ./zkServer.sh status -server 127.0.0.1:8080
 
-``` sh
+```
